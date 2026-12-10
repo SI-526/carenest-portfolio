@@ -48,7 +48,8 @@ summary { cursor: pointer; color: var(--teal); font-weight: 700; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.5rem; }
 figure { margin: 0; }
 .screen { background: var(--mint); padding: 1.25rem; border-radius: .75rem; }
-.screen img { display: block; width: min(100%, 13.5rem); height: auto; margin: auto; border-radius: .65rem; box-shadow: 0 .25rem 1rem #132f4526; }
+.screen a, .screen-pair a { display: block; }
+.screen img { display: block; width: min(100%, 16rem); height: auto; margin: auto; border-radius: .65rem; box-shadow: 0 .25rem 1rem #132f4526; }
 figcaption { margin-top: 1rem; }
 #process h3 { font-size: 1.4rem; margin-top: 2.25rem; }
 .research, .sprints, .comparisons, .screen-pair { display: grid; gap: 1rem; }
