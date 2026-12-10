@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CareNest brings the day’s plan, essential care information, and shift updates into one place for parents and sitters.">
+  <title>CareNest | A better childcare handoff</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">CareNest</a>
+        <div><a href="#product">Product</a><a href="#process">Process</a><a href="#build">Build</a></div>
+      </nav>
+      <div class="intro">
+        <div>
+          <p class="eyebrow">SI 526 · Team project</p>
+          <h1>One place for the childcare handoff.</h1>
+          <p class="lead">The sitter sees what matters today. The parent sees how the day went.</p>
+          <a class="button" href="#video">Watch the video</a>
+        </div>
+        <img src="assets/duck-family.png" width="264" height="264" alt="">
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="video">
+      <p class="eyebrow">The need</p>
+      <h2>Care information gets scattered.</h2>
+      <p>Between texts, WhatsApp, fridge notes, and quick conversations at the door, it’s easy for sitters to miss an activity or lose track of allergy and emergency instructions. CareNest gives parents and sitters one shared place to prepare for a shift and see what happened afterward.</p>
+      <video controls playsinline preload="metadata" poster="assets/video-poster.jpg" aria-label="CareNest marketing video">
+        <source src="assets/carenest.mp4" type="video/mp4">
+        <track kind="captions" src="assets/captions.vtt" srclang="en" label="English">
+
+        <a href="assets/carenest.mp4">Download the CareNest video</a>
+      </video>
+      <details>
+        <summary>Read the video transcript</summary>
+        <p>Where was that note? Texts, fridge notes, and rushed goodbyes can leave important details behind. With CareNest, parents share the day’s plan, allergies, and emergency contacts. Sitters see what’s next and record meals, naps, and notes. Parents can follow along and read the shift handover. CareNest. One place for the childcare handoff.</p>
+      </details>
+    </section>
+    <section id="product">
+      <p class="eyebrow">The product</p>
+      <h2>From the day’s plan to the handover.</h2>
+      <div class="grid">
+        <figure>
+          <div class="screen"><img src="assets/children.webp" alt="CareNest Children screen showing child profiles, allergy severity, and family contacts" loading="lazy"></div>
+          <figcaption><h3>Get everything ready</h3><p>Parents add child profiles, care instructions, allergies, and emergency contacts before the shift.</p></figcaption>
+        </figure>
+        <figure>
+          <div class="screen"><img src="assets/home.webp" alt="CareNest Home screen showing the current shift and emergency contacts" loading="lazy"></div>
+          <figcaption><h3>See what matters today</h3><p>Sitters open Home for the shift, the next scheduled activity, the checklist, and emergency contacts.</p></figcaption>
+        </figure>
+        <figure>
+          <div class="screen"><img src="assets/care-log.webp" alt="CareNest Care Log screen showing a child’s shift timeline with meals and activities" loading="lazy"></div>
+          <figcaption><h3>Share how it went</h3><p>Sitters log meals, naps, and other updates for each child. Parents can follow along and read the handover note.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="process">
+      <h2>Discovery and delivery</h2>
+
+      <h3>A late pivot narrowed discovery</h3>
+      <p>A late topic change left only a few days to plan discovery. One sitter told us she missed an event because the details were in WhatsApp and she only checked texts. We focused the MVP on the handoff so sitters could find the day’s plan, allergies, and emergency instructions in one place.</p>
+
+      <ul class="research" aria-label="Research and testing">
+        <li><strong>6</strong> interviews<br><small>5 sitters and 1 parent</small></li>
+        <li><strong>9</strong> competing products<br><small>Reviewed during discovery</small></li>
+        <li><strong>4</strong> usability sessions<br><small>Run on the demo build</small></li>
+      </ul>
+
+      <h3>What changed each sprint</h3>
+      <ol class="sprints">
+        <li>
+          <h4>Sprint 1 · Define the MVP</h4>
+          <p>We defined the MVP and its navigation. One developer wrote most of the code.</p>
+        </li>
+        <li>
+          <h4>Sprint 2 · Build the core flows</h4>
+          <p>We rotated roles and cut nonessential features. The build focused on child information, scheduling, the Home checklist, and the Care Log.</p>
+        </li>
+        <li>
+          <h4>Sprint 3 · Test the working app</h4>
+          <p>QA exposed gaps between Figma and the app. In testing, a sitter couldn’t add a Care Log entry and emergency contacts were hard to find. Scheduling tested best, so we kept its changes small.</p>
+        </li>
+        <li>
+          <h4>Sprint 4 · Fix what testing surfaced</h4>
+          <p>We made a screen-by-screen Figma checklist and used it to close gaps. We rebuilt the Care Log form, added allergy tags to meals, and moved emergency contacts up. Feedback led us to remove timed photo prompts and let parents choose whether photos were allowed.</p>
+        </li>
+      </ol>
+
+      <h3>What testing changed on screen</h3>
+      <div class="comparisons">
+        <article class="comparison">
+          <h4>Home</h4>
+          <div class="screen-pair">
+            <figure>
+              <img src="assets/home-before.webp" alt="Earlier Home screen with no emergency contacts visible below the shift" loading="lazy">
+              <figcaption>As tested</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/home.webp" alt="Updated Home screen with emergency contacts directly below the current shift" loading="lazy">
+              <figcaption>After testing</figcaption>
+            </figure>
+          </div>
+          <p>Emergency contacts moved directly below the current shift.</p>
+        </article>
+        <article class="comparison">
+          <h4>Care Log</h4>
+          <div class="screen-pair">
+            <figure>
+              <img src="assets/care-log-before.webp" alt="Earlier Care Log with a general New entry button" loading="lazy">
+              <figcaption>As tested</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/care-log.webp" alt="Updated Care Log with a child’s profile, Log Activity button, and shift timeline" loading="lazy">
+              <figcaption>After testing</figcaption>
+            </figure>
+          </div>
+          <p>A rebuilt entry form and a timeline for each child made the log easier to use.</p>
+        </article>
+      </div>
+
+      <h3>What we learned</h3>
+      <ul class="lessons">
+        <li><strong>Revisit scope as evidence changes.</strong> The late pivot, usability findings, and time limits helped us decide which features the handoff actually needed.</li>
+        <li><strong>Review the working app with design earlier.</strong> Comparing screens side by side gave developers specific fixes. We’d do that midway through the sprint so there’s time to address gaps before review.</li>
+        <li><strong>Verify AI-assisted changes with tests and review.</strong> We’d ask for a test that fails when the feature breaks and get a second, independent review for changes that touch data.</li>
+      </ul>
+    </section>
+    <section id="build">
+      <p class="eyebrow">The build</p>
+      <h2>A working app, tested on two phones.</h2>
+      <p>We built CareNest with HTML, CSS, and JavaScript and deployed it on Vercel. Supabase provides Postgres, photo storage, Google sign-in, and real-time updates. Database access rules keep each family’s data within its own space.</p>
+      <p>The team demonstrated the full handoff across two phones, with shift updates appearing on the other device within seconds.</p>
+      <a class="button" href="https://carenest-zeta-three.vercel.app/">Open CareNest</a>
+    </section>
+  </main>
+  <footer><div class="wrap"><strong>CareNest</strong><p>Cat Dog Sloth Trio · Alexis, Brooke, Isa, Kelvin, and Selina</p></div></footer>
+</body>
+</html>
